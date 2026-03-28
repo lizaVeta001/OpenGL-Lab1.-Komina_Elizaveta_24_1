@@ -1,0 +1,7 @@
+﻿  OpenGL_Lab1.cpp
+     Создается библиотека D:\Desktop\CompGr\Komina_Elizaveta_24_1\x64\Debug\OpenGL_Lab1.lib и объект D:\Desktop\CompGr\Komina_Elizaveta_24_1\x64\Debug\OpenGL_Lab1.exp
+LINK : warning LNK4217: Символ "glewInit", определенный в "glew.obj", импортирован "OpenGL_Lab1.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewGetErrorString", определенный в "glew.obj", импортирован "OpenGL_Lab1.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewGetString", определенный в "glew.obj", импортирован "OpenGL_Lab1.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewExperimental", определенный в "glew.obj", импортирован "OpenGL_Lab1.obj" в функции "main".
+  OpenGL_Lab1.vcxproj -> D:\Desktop\CompGr\Komina_Elizaveta_24_1\x64\Debug\OpenGL_Lab1.exe
